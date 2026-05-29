@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+*.pem
+*.key
+*.p12
+.env
+
+# Downloads
+downloads/
+*.mp4
+*.mkv
+*.avi
+
+# Logs
+*.log
+app.log
+
+# Temporary
+/tmp/
+*.tmp
